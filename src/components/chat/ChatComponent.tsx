@@ -10,7 +10,6 @@ import { useEffect } from 'react'
 import { getConversations } from '../../utils/handlers/chat'
 import useChatStore from '../../stores/chat'
 
-console.log('MY_VAR', import.meta.env.VITE_MY_VAR)
 console.log('MODE', import.meta.env.MODE)
 console.log('PROD', import.meta.env.PROD)
 console.log('DEV', import.meta.env.DEV)
